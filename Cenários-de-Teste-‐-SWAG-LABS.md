@@ -1,0 +1,1 @@
+O cenários de teste detalhados podem ser encontrados na doc [Cenários de Teste].(https://docs.google.com/document/d/1FPqvEQMfxiHNdwDZOzWgVB6fUiPkbYSOy6SRhbMlMdY/edit?usp=sharing)
